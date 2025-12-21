@@ -119,6 +119,10 @@ const favorites = [
         links: [
             { text: "华夏ERP", url: "https://www.gyjerp.com/" },
             { text: "星云ERP", url: "https://www.lframework.com" },
+            { text: "芋道ERP2", url: "https://gitee.com/zkool/yudao-erp2" },
+            { text: "芋道框架下的进销存升级（一）：Yudao-ERP2批次与序列号管理模块设计与实现", url: "https://blog.csdn.net/zha0ku1/article/details/152120771" },
+            { text: "芋道框架下的进销存升级（二）：Yudao-ERP2打印模板管理的设计与实现", url: "https://blog.csdn.net/zha0ku1/article/details/154641333" },
+            { text: "芋道框架下的进销存升级（三）：Yudao-ERP2异步导出/导入Excel的设计与实现", url: "https://blog.csdn.net/zha0ku1/article/details/156064637" },
 
         ], href: "" },
 ];
